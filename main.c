@@ -1,6 +1,8 @@
-include <stdio.h>
+#include <stdio.h>
 int main()
 {
-    printf("hello world 你是个小白不小白");
-
+    int a, b;
+    scanf("%d%d", &a, &b);
+    printf("%d+%d=%d\n", a, b, a + b);
+    return 0;
 }
